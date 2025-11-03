@@ -12,3 +12,5 @@ RECIPE
 - kalamansi
 - Sili
 - Magic Sarap
+- sibuyas
+- bawang
