@@ -14,3 +14,7 @@ RECIPE
 - Magic Sarap
 - sibuyas
 - bawang
+
+SINIGANG
+MENUDO
+MECHADO
